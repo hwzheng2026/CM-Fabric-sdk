@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+*.db
+.idea/
+.vscode/
+build/
+dist/
+*.swp

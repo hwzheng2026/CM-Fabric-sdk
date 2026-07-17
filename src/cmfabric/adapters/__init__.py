@@ -1,0 +1,1 @@
+"""ChainAdapter implementations."""
